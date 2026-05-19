@@ -1,0 +1,22 @@
+# 数据文件（不提交到 Git）
+GG监管.gdb/
+批后监管系统.xlsx
+地图.aprx
+Index/
+.backups/
+
+# 上传文件
+uploads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+*.lock
+Thumbs.db
